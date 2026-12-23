@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f6f0">
-  <meta name="description" content="Авторское путешествие на остров Тодду, Мальдивы. 8 дней и 7 ночей с человеком, который знает остров: океан, риф, черепахи и настоящая местная жизнь.">
+  <meta name="description" content="Авторское путешествие на остров Тодду, Мальдивы. 10 дней и 9 ночей с человеком, который знает остров: океан, риф, черепахи и настоящая местная жизнь.">
   <title>Тодду для своих — авторское путешествие на Мальдивы</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -136,6 +136,20 @@
     @media(max-width:760px){.credentials{grid-template-columns:1fr;margin-top:50px}.credential,.credential:first-child{border-left:0;padding:20px 0}.credential+ .credential{border-top:1px solid #cbdad3}.credential strong{font-size:32px}}
     @media(max-width:480px){.hero h1{font-size:50px}.hero-image-wrap{width:100%}.hero-image{height:100%}.photo-note{font-size:10px;padding:12px 14px}.experience-grid{grid-template-columns:1fr}.experience:first-child{grid-column:auto}.experience{min-height:360px}.experience h3{font-size:28px}.story-visual img{height:440px}.details-photo img:first-child{height:350px}.details-photo img:last-child{height:245px}.footer{flex-direction:column;gap:9px}.contact-buttons .button{flex:1}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+  
+    .reviews{background:var(--cream)}
+    .reviews-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;margin-top:46px}
+    .review{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:28px 26px;margin:0}
+    .review p{font-size:14px;line-height:1.8;color:var(--ink);margin:0 0 18px}
+    .review figcaption{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--teal)}
+    .tdc{padding:70px 0}
+    .tdc-inner{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+    .tdc h2{font-family:var(--serif);font-weight:400;letter-spacing:-.04em;font-size:clamp(32px,3.4vw,46px);line-height:1.15;margin:16px 0 14px}
+    .tdc p{font-size:14px;line-height:1.9;color:var(--muted);margin:0}
+    .tdc-links{display:flex;flex-direction:column;gap:12px}
+    .tdc-links a{display:flex;justify-content:space-between;align-items:center;text-decoration:none;border:1px solid var(--teal);border-radius:40px;padding:15px 24px;color:var(--teal);font-size:13px;font-weight:800}
+    .tdc-links a:hover{background:var(--teal);color:var(--white)}
+    @media(max-width:760px){.reviews-grid{grid-template-columns:1fr}.tdc-inner{grid-template-columns:1fr;gap:26px}}
   </style>
 </head>
 <body>
@@ -143,7 +157,7 @@
     <nav class="container nav" aria-label="Основная навигация">
       <a class="brand" href="#top" aria-label="Тодду для своих, наверх"><span class="brand-mark">т</span><span>Тодду для своих<small>Авторские путешествия</small></span></a>
       <div class="nav-links" id="nav-links">
-        <a href="#experience">Что увидим</a><a href="#format">Формат поездки</a><a href="#author">Обо мне</a>
+        <a href="#experience">Что увидим</a><a href="#format">Формат поездки</a><a href="#author">Обо мне</a><a href="#reviews">Отзывы</a><a href="#tdc">Экскурсии</a><a href="./kak-dobratsya.html">Как добраться</a>
       </div>
       <a class="nav-cta" href="https://t.me/o_koroleva6" target="_blank" rel="noopener noreferrer">Написать мне <span class="arrow" aria-hidden="true">↗</span></a>
       <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-links">☰</button>
@@ -157,7 +171,7 @@
           <span class="eyebrow">Мальдивы, как их знают местные</span>
           <h1 id="hero-title">Остров, на который хочется <em>вернуться.</em></h1>
           <p class="intro">Авторское путешествие на Тодду: океан, риф и неспешная жизнь маленького острова. Я покажу места, которые сама открыла за почти месяц на Мальдивах.</p>
-          <div class="hero-actions"><a class="button" href="https://t.me/o_koroleva6" target="_blank" rel="noopener noreferrer">Поехать со мной <span class="arrow" aria-hidden="true">↗</span></a><a class="text-link" href="#island">Узнать об острове</a></div>
+          <div class="hero-actions"><a class="button" href="https://t.me/o_koroleva6" target="_blank" rel="noopener noreferrer">Поехать со мной <span class="arrow" aria-hidden="true">↗</span></a><a class="text-link" href="#island">Узнать об острове</a><a class="text-link" href="./kak-dobratsya.html">Как добраться</a></div>
         </div>
         <div class="hero-image-wrap">
           <img class="hero-image" src="./assets/photo-5.jpg" alt="Белый пляж и пальмы на острове Тодду" fetchpriority="high">
@@ -168,7 +182,7 @@
     </section>
 
     <div class="quick-facts" id="island"><div class="container facts-grid">
-      <div class="fact"><strong>8 дней</strong><span>7 ночей на острове</span></div>
+      <div class="fact"><strong>10 дней</strong><span>9 ночей на острове</span></div>
       <div class="fact"><strong>Тодду</strong><span>Локальный остров</span></div>
       <div class="fact"><strong>Малая группа</strong><span>Своя компания</span></div>
       <div class="fact"><strong>Ваш ритм</strong><span>Гибкая программа</span></div>
@@ -201,9 +215,9 @@
     </section>
 
     <section class="format section" id="format">
-      <div class="container"><div class="format-head"><div><span class="eyebrow">Ваше путешествие</span><h2>Достаточно планов, чтобы расслабиться. Достаточно свободы, чтобы <span class="italic">быть собой.</span></h2></div><p>Я встречаю группу в аэропорту и остаюсь с вами на Тодду все 8 дней. Дальше — остров, океан и программа, которая подстраивается под погоду и настроение.</p></div>
+      <div class="container"><div class="format-head"><div><span class="eyebrow">Ваше путешествие</span><h2>Достаточно планов, чтобы расслабиться. Достаточно свободы, чтобы <span class="italic">быть собой.</span></h2></div><p>Я встречаю группу в аэропорту и остаюсь с вами на Тодду все 10 дней. Дальше — остров, океан и программа, которая подстраивается под погоду и настроение.</p></div>
         <div class="format-list">
-          <div class="format-row"><span class="n">01</span><h3>8 дней / 7 ночей</h3><p>Время познакомиться с островом без спешки.</p></div>
+          <div class="format-row"><span class="n">01</span><h3>10 дней / 9 ночей</h3><p>Время познакомиться с островом без спешки.</p></div>
           <div class="format-row"><span class="n">02</span><h3>Маленькая группа</h3><p>Подойдёт друзьям, парам и соло-путешественникам.</p></div>
           <div class="format-row"><span class="n">03</span><h3>Гибкий маршрут</h3><p>Несколько важных точек и свободное время для ваших открытий.</p></div>
           <div class="format-row"><span class="n">04</span><h3>Местная команда</h3><p>Морские активности и дайвинг — с профессионалами, которым я доверяю.</p></div>
@@ -215,7 +229,9 @@
 
     <section class="details section"><div class="container details-grid"><div><span class="eyebrow">Для кого эта поездка</span><h2>Для тех, кому хочется <span class="italic">настоящего.</span></h2><p>Если вам ближе живые места, прогулки и океан, чем готовый сценарий по минутам, на Тодду вам будет хорошо.</p><ul><li>Друзьям, которые ищут активный отдых вместе.</li><li>Тем, кто путешествует один и хочет чувствовать себя уверенно, сохраняя личное пространство.</li><li>Парам, которым интересно открыть Мальдивы за пределами резорта.</li></ul></div><div class="details-photo"><img src="./assets/photo-6.jpg" alt="Тихий пляж острова Тодду" loading="lazy"><img src="./assets/photo-1.jpg" alt="Золотой закат над океаном" loading="lazy"></div></div></section>
 
-    <section class="contact" id="contact"><div class="container"><div class="contact-inner"><div><span class="eyebrow">Первый поток набирается</span><h2>Увидимся <em>на Тодду?</em></h2></div><div class="contact-aside"><p>Напишите мне — расскажу подробнее о программе, ближайших датах и отвечу на ваши вопросы.</p><div class="contact-buttons"><a class="button" href="https://t.me/o_koroleva6" target="_blank" rel="noopener noreferrer">Написать в Telegram <span class="arrow" aria-hidden="true">↗</span></a><a class="button button-outline" href="https://www.instagram.com/olka_korole" target="_blank" rel="noopener noreferrer">Instagram <span class="arrow" aria-hidden="true">↗</span></a></div></div></div><footer class="footer"><span>Тодду для своих · Мальдивы</span><a href="#top">Наверх ↑</a></footer></div></section>
+    <section class="reviews section" id="reviews"><div class="container"><div class="section-heading"><span class="eyebrow">Отзывы</span><h2>Что говорят те, кто уже был <span class="italic">со мной на Тодду.</span></h2><p>Ноябрь 2026: группа, которую я сопровождала на острове.</p></div><div class="reviews-grid"><figure class="review"><p>Спасибо тебе за эти дни ❤️ С тобой я почувствовала себя немножко жителем острова ☺️ Классно, когда гид не просто человек, который может рассказать факты, а человек, который с тобой 24/7 эти факты «пробует». Мне было приятно провести с тобой эти дни, спасибо ❤️</p><figcaption>Лиза</figcaption></figure><figure class="review"><p>Оля – отличный сопровождающий гид! Всегда на связи, можно обращаться по любым вопросам – сделает всё возможное, чтобы помочь и сделать отдых максимально комфортным! Очень круто иметь своего друга на острове! Автоматически отпадает большое количество проблем и высвобождается время на себя любимых) Рекомендую обратиться к Оле, если мечтаете по-настоящему отдохнуть, а не решать кучу бытовых и организационных вопросов по своему отпуску.</p><figcaption>Татьяна</figcaption></figure><figure class="review"><p>Оленька, спасибо за невероятно круто проведённое время! Всегда подбадривала и с позитивом помогала переступать свои страхи и решаться исполнять свои желания 👌 С такой командой было не страшно даже впервые решиться на ночной снорклинг 😂 Это было впечатляюще! За фотоконтент ❤️ ты умничка! Я очень хочу снова повторить такой крутой опыт ещё раз, в такой же компании!</p><figcaption>Яна</figcaption></figure><figure class="review"><p>Была крутая организация, хорошие условия для отдыха, очень дружелюбная атмосфера, забота о каждом участнике. Очень крутая насыщенная программа, крутые экскурсии. Много положительных эмоций. Мне очень понравилось первое знакомство с островом Тодду. Пожалуй, это лучшее путешествие, что у меня было. Было всё уютно, просто и по-домашнему.</p><figcaption>Маша</figcaption></figure><figure class="review"><p>Спасибо Оле за сопровождение нашей группы, доброжелательность, а также поддержку. Было страшно плавать с акулами, но уверенный тон Оли развеял все сомнения)) В итоге плавание с акулами стало одним из самых запоминающихся моментов поездки)) А ещё Оля ловко справлялась с английским языком там, где у нас возникал языковой барьер.</p><figcaption>Мария</figcaption></figure></div></div></section>
+    <section class="tdc" id="tdc"><div class="container tdc-inner"><div><span class="eyebrow">Экскурсии</span><h2>Экскурсии с Thoddoo <span class="italic">Diving Center</span></h2><p>Манты, акулы-няньки, песчаная коса, дайвинг и рыбалка на закате. Расписание, цены и запись у гидов дайв-центра.</p></div><div class="tdc-links"><a href="https://t.me/Thoddoo_Guides" target="_blank" rel="noopener noreferrer">Записаться: Telegram @Thoddoo_Guides <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/diving_in_thoddoo" target="_blank" rel="noopener noreferrer">Instagram @diving_in_thoddoo <span aria-hidden="true">↗</span></a></div></div></section>
+    <section class="contact" id="contact"><div class="container"><div class="contact-inner"><div><span class="eyebrow">Первый поток набирается</span><h2>Увидимся <em>на Тодду?</em></h2></div><div class="contact-aside"><p>Напишите мне — расскажу подробнее о программе, ближайших датах и отвечу на ваши вопросы.</p><div class="contact-buttons"><a class="button" href="https://t.me/o_koroleva6" target="_blank" rel="noopener noreferrer">Написать в Telegram <span class="arrow" aria-hidden="true">↗</span></a><a class="button button-outline" href="./kak-dobratsya.html">Как добраться</a><a class="button button-outline" href="https://www.instagram.com/olka_korole" target="_blank" rel="noopener noreferrer">Instagram <span class="arrow" aria-hidden="true">↗</span></a></div></div></div><footer class="footer"><span>Тодду для своих · Мальдивы</span><a href="#top">Наверх ↑</a></footer></div></section>
   </main>
 <script>
     const toggle=document.querySelector('.menu-toggle');
